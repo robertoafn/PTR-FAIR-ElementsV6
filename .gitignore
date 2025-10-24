@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Environments
+.venv/
+.env/
+
+# Data (local artifacts)
+/data/raw/
+/data/interim/
+/data/processed/
+
+# Notebooks/outputs
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code
+.vscode/
+
+# Temp artifacts
+*.tmp
+*.log

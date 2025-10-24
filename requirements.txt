@@ -1,0 +1,14 @@
+# Requisitos mínimos (pinned) — copiar como requirements.txt en el nuevo proyecto
+numpy==2.0.2
+pandas==2.3.3
+pandera==0.26.1
+pyarrow==21.0.0
+typer==0.12.5
+click==8.1.7
+pytest==8.3.3  # opcional si ejecuta tests
+matplotlib==3.9.0
+ruff==0.6.9
+black==24.8.0
+pre-commit==3.7.1
+build==1.2.1
+twine==5.1.1

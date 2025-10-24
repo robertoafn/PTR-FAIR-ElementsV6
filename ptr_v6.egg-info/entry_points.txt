@@ -1,0 +1,2 @@
+[console_scripts]
+ptr-run = src.run_pipeline:app

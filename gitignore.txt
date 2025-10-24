@@ -1,0 +1,27 @@
+# .gitignore sugerido para el nuevo proyecto
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Entornos
+.venv/
+.env/
+
+# Datos locales
+/data/raw/
+/data/interim/
+/data/processed/
+
+# Notebooks/outputs
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code
+.vscode/
+
+# Artefactos temporales
+*.tmp
+*.log

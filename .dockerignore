@@ -1,0 +1,23 @@
+# Ignore VCS and caches
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Local data artifacts (mounted at runtime instead)
+data/interim/
+data/processed/
+
+# Docs images (generated)
+docs/QA/img/
+
+# OS junk
+.DS_Store
+Thumbs.db

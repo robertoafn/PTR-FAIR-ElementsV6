@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ptr-v6"
+version = "0.1.0"
+description = "PTR V6 — PubChem Periodic Table normalized + validated (FAIR + IUPAC)"
+authors = [{ name="PTR Team" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["chemistry", "IUPAC", "FAIR", "ETL", "PubChem"]
+classifiers = [
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3 :: Only",
+	"Programming Language :: Python :: 3.10",
+	"Programming Language :: Python :: 3.11",
+	"Programming Language :: Python :: 3.12",
+	"Operating System :: OS Independent",
+	"Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://github.com/rober/PTR-V6"
+Repository = "https://github.com/rober/PTR-V6.git"
+
+[project.scripts]
+ptr-run = "src.run_pipeline:app"
+
+[tool.setuptools]
+packages = ["src"]
+license-files = ["LICENSE"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+include = "\\.(py)$"
+exclude = '''
+/(\.git|\.venv|data|docs)/
+'''
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = [
+	".git",
+	".venv",
+	"data",
+	"docs",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501", "I001"]
